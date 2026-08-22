@@ -1,0 +1,72 @@
+2026-08-11 20:06:48 | INFO     | utils.data_loader | Opening workbook: C:\Users\rahul\Downloads\EduPro_Project(1)\EduPro_Project\data\edupro.xlsx
+2026-08-11 20:06:50 | INFO     | utils.data_loader | Workbook structure validated: all sheets and required columns present.
+2026-08-11 20:06:50 | INFO     | utils.data_loader | Loaded sheet 'Users' with shape (3000, 5)
+2026-08-11 20:06:50 | INFO     | utils.data_loader | Loaded sheet 'Teachers' with shape (60, 7)
+2026-08-11 20:06:50 | INFO     | utils.data_loader | Loaded sheet 'Courses' with shape (60, 8)
+2026-08-11 20:06:50 | INFO     | utils.data_loader | Loaded sheet 'Transactions' with shape (10000, 7)
+2026-08-11 20:06:50 | INFO     | utils.data_loader | Data quality report generated.
+2026-08-11 20:06:50 | INFO     | utils.data_loader | No referential integrity violations detected.
+2026-08-11 20:06:50 | INFO     | utils.preprocessing | CLEANING: All TransactionDate values parsed successfully as datetime64.
+2026-08-11 20:06:50 | INFO     | utils.preprocessing | CLEANING: All ID columns normalized to stripped string type for reliable join keys.
+2026-08-11 20:06:50 | INFO     | utils.preprocessing | CLEANING: Categorical text columns (Gender, Expertise, CourseCategory, CourseType, CourseLevel, PaymentMethod) stripped of whitespace for consistent grouping.
+2026-08-11 20:06:50 | INFO     | utils.preprocessing | CLEANING: No missing values, duplicate IDs, or out-of-range ratings were present in the source workbook, so no imputation or row removal was required beyond the defensive checks above.
+2026-08-11 20:06:51 | INFO     | utils.preprocessing | Master dataset built: 10000 rows x 24 cols (matches Transactions row count).
+2026-08-11 20:06:51 | INFO     | utils.feature_engineering | Instructor-level features engineered for 60 instructors.
+2026-08-11 20:06:51 | INFO     | utils.database | Database schema initialized at C:\Users\rahul\Downloads\EduPro_Project(1)\EduPro_Project\database\edupro.db
+2026-08-11 20:06:51 | INFO     | utils.database | Core tables persisted to SQLite.
+2026-08-11 20:06:51 | INFO     | utils.database | Instructor/course metrics persisted to SQLite.
+2026-08-11 20:06:51 | INFO     | utils.database | Data quality log written (20 rows).
+2026-08-11 20:06:58 | INFO     | utils.data_loader | Opening workbook: C:\Users\rahul\Downloads\EduPro_Project(1)\EduPro_Project\data\edupro.xlsx
+2026-08-11 20:07:00 | INFO     | utils.data_loader | Workbook structure validated: all sheets and required columns present.
+2026-08-11 20:07:03 | INFO     | utils.data_loader | Loaded sheet 'Users' with shape (3000, 5)
+2026-08-11 20:07:03 | INFO     | utils.data_loader | Loaded sheet 'Teachers' with shape (60, 7)
+2026-08-11 20:07:03 | INFO     | utils.data_loader | Loaded sheet 'Courses' with shape (60, 8)
+2026-08-11 20:07:03 | INFO     | utils.data_loader | Loaded sheet 'Transactions' with shape (10000, 7)
+2026-08-11 20:07:03 | INFO     | utils.data_loader | Data quality report generated.
+2026-08-11 20:07:03 | INFO     | utils.data_loader | No referential integrity violations detected.
+2026-08-11 20:07:03 | INFO     | utils.preprocessing | CLEANING: All TransactionDate values parsed successfully as datetime64.
+2026-08-11 20:07:03 | INFO     | utils.preprocessing | CLEANING: All ID columns normalized to stripped string type for reliable join keys.
+2026-08-11 20:07:03 | INFO     | utils.preprocessing | CLEANING: Categorical text columns (Gender, Expertise, CourseCategory, CourseType, CourseLevel, PaymentMethod) stripped of whitespace for consistent grouping.
+2026-08-11 20:07:03 | INFO     | utils.preprocessing | CLEANING: No missing values, duplicate IDs, or out-of-range ratings were present in the source workbook, so no imputation or row removal was required beyond the defensive checks above.
+2026-08-11 20:07:03 | INFO     | utils.preprocessing | Master dataset built: 10000 rows x 24 cols (matches Transactions row count).
+2026-08-11 20:07:03 | INFO     | utils.feature_engineering | Instructor-level features engineered for 60 instructors.
+2026-08-11 20:07:04 | INFO     | utils.database | Database schema initialized at C:\Users\rahul\Downloads\EduPro_Project(1)\EduPro_Project\database\edupro.db
+2026-08-11 20:07:04 | INFO     | utils.database | Core tables persisted to SQLite.
+2026-08-11 20:07:04 | INFO     | utils.database | Instructor/course metrics persisted to SQLite.
+2026-08-11 20:07:04 | INFO     | utils.database | Data quality log written (20 rows).
+2026-08-22 13:37:42 | INFO     | utils.data_loader | Opening workbook: C:\Users\rahul\Downloads\EduPro_Project(1)\EduPro_Project\data\edupro.xlsx
+2026-08-22 13:37:42 | INFO     | utils.data_loader | Workbook structure validated: all sheets and required columns present.
+2026-08-22 13:37:43 | INFO     | utils.data_loader | Loaded sheet 'Users' with shape (3000, 5)
+2026-08-22 13:37:43 | INFO     | utils.data_loader | Loaded sheet 'Teachers' with shape (60, 7)
+2026-08-22 13:37:43 | INFO     | utils.data_loader | Loaded sheet 'Courses' with shape (60, 8)
+2026-08-22 13:37:43 | INFO     | utils.data_loader | Loaded sheet 'Transactions' with shape (10000, 7)
+2026-08-22 13:37:43 | INFO     | utils.data_loader | Data quality report generated.
+2026-08-22 13:37:43 | INFO     | utils.data_loader | No referential integrity violations detected.
+2026-08-22 13:37:43 | INFO     | utils.preprocessing | CLEANING: All TransactionDate values parsed successfully as datetime64.
+2026-08-22 13:37:43 | INFO     | utils.preprocessing | CLEANING: All ID columns normalized to stripped string type for reliable join keys.
+2026-08-22 13:37:43 | INFO     | utils.preprocessing | CLEANING: Categorical text columns (Gender, Expertise, CourseCategory, CourseType, CourseLevel, PaymentMethod) stripped of whitespace for consistent grouping.
+2026-08-22 13:37:43 | INFO     | utils.preprocessing | CLEANING: No missing values, duplicate IDs, or out-of-range ratings were present in the source workbook, so no imputation or row removal was required beyond the defensive checks above.
+2026-08-22 13:37:43 | INFO     | utils.preprocessing | Master dataset built: 10000 rows x 24 cols (matches Transactions row count).
+2026-08-22 13:37:43 | INFO     | utils.feature_engineering | Instructor-level features engineered for 60 instructors.
+2026-08-22 13:37:43 | INFO     | utils.database | Database schema initialized at C:\Users\rahul\Downloads\EduPro_Project(1)\EduPro_Project\database\edupro.db
+2026-08-22 13:37:43 | INFO     | utils.database | Core tables persisted to SQLite.
+2026-08-22 13:37:43 | INFO     | utils.database | Instructor/course metrics persisted to SQLite.
+2026-08-22 13:37:43 | INFO     | utils.database | Data quality log written (20 rows).
+2026-08-22 13:38:00 | INFO     | utils.data_loader | Opening workbook: C:\Users\rahul\Downloads\EduPro_Project(1)\EduPro_Project\data\edupro.xlsx
+2026-08-22 13:38:02 | INFO     | utils.data_loader | Workbook structure validated: all sheets and required columns present.
+2026-08-22 13:38:04 | INFO     | utils.data_loader | Loaded sheet 'Users' with shape (3000, 5)
+2026-08-22 13:38:04 | INFO     | utils.data_loader | Loaded sheet 'Teachers' with shape (60, 7)
+2026-08-22 13:38:04 | INFO     | utils.data_loader | Loaded sheet 'Courses' with shape (60, 8)
+2026-08-22 13:38:04 | INFO     | utils.data_loader | Loaded sheet 'Transactions' with shape (10000, 7)
+2026-08-22 13:38:04 | INFO     | utils.data_loader | Data quality report generated.
+2026-08-22 13:38:04 | INFO     | utils.data_loader | No referential integrity violations detected.
+2026-08-22 13:38:04 | INFO     | utils.preprocessing | CLEANING: All TransactionDate values parsed successfully as datetime64.
+2026-08-22 13:38:04 | INFO     | utils.preprocessing | CLEANING: All ID columns normalized to stripped string type for reliable join keys.
+2026-08-22 13:38:04 | INFO     | utils.preprocessing | CLEANING: Categorical text columns (Gender, Expertise, CourseCategory, CourseType, CourseLevel, PaymentMethod) stripped of whitespace for consistent grouping.
+2026-08-22 13:38:04 | INFO     | utils.preprocessing | CLEANING: No missing values, duplicate IDs, or out-of-range ratings were present in the source workbook, so no imputation or row removal was required beyond the defensive checks above.
+2026-08-22 13:38:04 | INFO     | utils.preprocessing | Master dataset built: 10000 rows x 24 cols (matches Transactions row count).
+2026-08-22 13:38:04 | INFO     | utils.feature_engineering | Instructor-level features engineered for 60 instructors.
+2026-08-22 13:38:05 | INFO     | utils.database | Database schema initialized at C:\Users\rahul\Downloads\EduPro_Project(1)\EduPro_Project\database\edupro.db
+2026-08-22 13:38:05 | INFO     | utils.database | Core tables persisted to SQLite.
+2026-08-22 13:38:05 | INFO     | utils.database | Instructor/course metrics persisted to SQLite.
+2026-08-22 13:38:05 | INFO     | utils.database | Data quality log written (20 rows).

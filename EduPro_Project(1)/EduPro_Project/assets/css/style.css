@@ -1,0 +1,75 @@
+/* assets/css/style.css — EduPro dashboard theme */
+
+.main .block-container {
+    padding-top: 1.5rem;
+    padding-bottom: 3rem;
+    max-width: 1300px;
+}
+
+.edupro-header {
+    padding: 1.2rem 1.6rem;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #1e3a5f 0%, #2c5f8a 100%);
+    color: #ffffff;
+    margin-bottom: 1.5rem;
+}
+.edupro-header h1 {
+    margin: 0;
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+.edupro-header p {
+    margin: 0.25rem 0 0 0;
+    opacity: 0.85;
+    font-size: 0.95rem;
+}
+
+.kpi-card {
+    background: #ffffff;
+    border: 1px solid #e6e9ef;
+    border-radius: 12px;
+    padding: 1rem 1.1rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+.kpi-card .kpi-label {
+    font-size: 0.78rem;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 0.3rem;
+}
+.kpi-card .kpi-value {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #1e3a5f;
+}
+
+.tier-high { color: #1a7f37; font-weight: 600; }
+.tier-mid { color: #b08900; font-weight: 600; }
+.tier-low { color: #cf222e; font-weight: 600; }
+
+.insight-box {
+    background: #f4f8fb;
+    border-left: 4px solid #2c5f8a;
+    border-radius: 6px;
+    padding: 0.8rem 1rem;
+    margin: 0.5rem 0;
+    font-size: 0.92rem;
+}
+.warning-box {
+    background: #fff8f0;
+    border-left: 4px solid #d97706;
+    border-radius: 6px;
+    padding: 0.8rem 1rem;
+    margin: 0.5rem 0;
+    font-size: 0.92rem;
+}
+
+.edupro-footer {
+    text-align: center;
+    color: #9ca3af;
+    font-size: 0.8rem;
+    margin-top: 2.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid #e6e9ef;
+}
